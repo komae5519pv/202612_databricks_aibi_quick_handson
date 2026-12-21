@@ -9,8 +9,8 @@ VOL_REPORTS = "reports"    # 店舗の月次報告（PDF）
 VOL_RAW = "raw"            # CSV の置き場
 
 # --- AI 関数で使うモデル（02_追加課題 で使う）---
-LLM_ENDPOINT = "databricks-claude-sonnet-4-6"
-# LLM_ENDPOINT = "databricks-gpt-5-4"
+LLM_ENDPOINT = "system.ai.claude-sonnet-4-6"        # Unity ゲートウェイのモデル名（AI ゲートウェイ → モデルで確認できる）
+# LLM_ENDPOINT = "databricks-claude-sonnet-4-6"   # Serving のエンドポイント名で指定する場合
 
 # --- カタログ・スキーマ・ボリュームの初期化 ---
 # spark.sql(f"CREATE CATALOG IF NOT EXISTS {CATALOG}")
