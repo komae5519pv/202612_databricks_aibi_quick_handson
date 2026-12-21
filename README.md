@@ -48,7 +48,7 @@ erDiagram
 ## 進め方（ハンズオン当日）
 
 1. **データを準備する**（ファイルを手で置く作業はありません）
-   1. このリポジトリを Git フォルダーとしてクローンする（ワークスペース → 自分のフォルダー → 作成 → Git フォルダー。URL は `https://github.com/komae5519pv/databricks_aibi_quick_handson_202612`）
+   1. このリポジトリを Git フォルダーとしてクローンする（ワークスペース → 自分のフォルダー → 作成 → Git フォルダー。URL は `https://github.com/komae5519pv/202612_databricks_aibi_quick_handson`）
    2. `notebooks/00_config` の先頭の `CATALOG`（と、一人ずつ分けるなら `SCHEMA`）を書き換える
    3. `notebooks/01_データを準備する` を［すべてを実行］する。ボリューム `raw`・`reports` を作り、CSV 5つと PDF 72本をボリュームにコピーし、テーブル5つ（説明・主キー・外部キー付き）を作る（約2〜3分）
    - 画面で CSV からテーブルを作る体験をしたいときは、`data/csv` の CSV をダウンロードして、カタログ → スキーマ → 作成 → テーブルから作ってもよい。その場合も、PDF は上のノートブックでボリュームに置く
